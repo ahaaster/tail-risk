@@ -1,6 +1,7 @@
 import numpy as np
 import pandas as pd
-from pathlib import Path
+
+from .run_analysis import WORKING_DIR
 
 
 def clean_structurally(df: pd.DataFrame) -> pd.DataFrame:
@@ -75,7 +76,7 @@ if __name__ == "__main__":
     markets = ("sp500", "euronext")
     interval = ("daily", "5min")
 
-    data_path = Path(__file__).resolve().parents[1] / "data"
+    data_path = WORKING_DIR / "data"
 
     for market in markets:
         target_name = f"{market}_{interval[0]}.csv"

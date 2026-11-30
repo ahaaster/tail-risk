@@ -16,8 +16,8 @@ from tail_risk.core import calc_hill_curve, create_iqr_band, calc_quartiles, kup
 from tail_risk.core import christoffersen_test, rolling_sigma, ewma_sigma
 from tail_risk.core import NU_GRID, fit_nu_per_block
 from tail_risk.simulation import simulate_data
-from tail_risk.plots import plot_hill_curves, plot_ecdf, plot_exceedance_over_time
-from tail_risk.plots import plot_exceedance_summary
+from tail_risk.plots import plot_exceedance_summary, plot_ecdf
+from tail_risk.plots import plot_hill_curves, plot_exceedance_over_time
 
 jax.config.update("jax_enable_x64", True)
 
